@@ -96,7 +96,9 @@
       border-radius: 10px;
       border: 1px solid #e0e8ef;
       box-shadow: 0 4px 24px rgba(13,43,69,0.08);
+      background: #eef3f7;
     }
+    .leaflet-container { background: #eef3f7; }
 
     /* ── CALLOUT ── */
     .callout {
@@ -310,10 +312,10 @@
       zoomControl: true,
     });
 
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/">CARTO</a>',
-      maxZoom: 18,
-    }).addTo(map);
+    // No external basemap tiles: CARTO retired its keyless basemaps (showed an
+    // "API KEY REQUIRED" watermark). For a county-level service-area map the PA
+    // county shapes below are the content, drawn on a clean light background —
+    // no API key, no third-party tile dependency.
 
     // us-atlas counties-10m via jsDelivr (CORS-safe, no API key needed)
     fetch('https://cdn.jsdelivr.net/npm/us-atlas@3/counties-10m.json')
@@ -332,8 +334,8 @@
             if (EXCLUDED.has(name))
               return { fillColor: '#cc3333', fillOpacity: 0.45, color: '#991111', weight: 1.5 };
             if (IN_RANGE.has(name))
-              return { fillColor: '#26AAE7', fillOpacity: 0.35, color: '#1B3A5C', weight: 1.5 };
-            return { fillColor: '#bbbbbb', fillOpacity: 0.18, color: '#999999', weight: 0.8 };
+              return { fillColor: '#26AAE7', fillOpacity: 0.55, color: '#1B3A5C', weight: 1.5 };
+            return { fillColor: '#dfe5ea', fillOpacity: 0.9, color: '#b9c3cd', weight: 0.8 };
           },
           onEachFeature: (feature, layer) => {
             const name = feature.properties.NAME;
