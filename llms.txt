@@ -1,0 +1,34 @@
+# HelloSun
+
+> HelloSun is a veteran-owned installer of premium, customer-owned solar and battery systems in Eastern Pennsylvania, based in Reading, PA. Theme: energy independence, installed. Purchase only (cash, check, ACH, or the homeowner's own bank or credit-union loan). No leases, no power-purchase agreements (PPAs), no door-to-door sales, no commissioned salespeople, no surprises.
+
+- Legal name: HelloSun, LLC
+- Based in: Reading, Berks County, Pennsylvania
+- Service area: Eastern Pennsylvania, including Berks, Lehigh, Northampton, Lancaster, Chester, and Lebanon counties. Not served: the City of Philadelphia, the City of Allentown (surrounding Lehigh County townships are served), and anywhere outside Pennsylvania.
+- Services: residential solar (rooftop and ground-mount), battery storage and whole-home backup, solar-ready roofing, commercial and agricultural solar, SREC setup help
+- Pennsylvania Home Improvement Contractor registration: PA227568
+- Phone: (484) 769-1333
+- Email: info@hellosun.solar
+- Website: https://www.hellosun.solar
+
+## Key pages
+
+- [Home](https://www.hellosun.solar/): who HelloSun is and how we work
+- [Residential solar](https://www.hellosun.solar/residential): custom home solar systems
+- [Battery storage](https://www.hellosun.solar/battery): backup power and energy independence
+- [Commercial and agricultural solar](https://www.hellosun.solar/commercial)
+- [Solar-ready roofing](https://www.hellosun.solar/roofing)
+- [FAQ](https://www.hellosun.solar/faq): ownership, cost, net metering, SRECs, batteries, the process
+- [Service area](https://www.hellosun.solar/service-area): counties served and not served
+- [SREC help](https://www.hellosun.solar/srec)
+- [Portfolio](https://www.hellosun.solar/portfolio): completed projects
+- [About](https://www.hellosun.solar/about)
+- [Contact](https://www.hellosun.solar/contact)
+
+## Local pages
+
+- [Reading and Berks County](https://www.hellosun.solar/solar-reading-pa)
+- [Lehigh Valley](https://www.hellosun.solar/solar-lehigh-valley-pa)
+- [Lancaster County](https://www.hellosun.solar/solar-lancaster-county-pa)
+- [Chester County](https://www.hellosun.solar/solar-chester-county-pa)
+- [Lebanon County](https://www.hellosun.solar/solar-lebanon-pa)
