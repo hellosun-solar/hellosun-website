@@ -1,10 +1,10 @@
 # HelloSun
 
-> HelloSun is a veteran-owned installer of premium solar and battery systems in Eastern Pennsylvania, based in Reading, PA. Theme: energy independence, installed. Free quotes for homes, farms, and businesses. Every system is owned by the customer from day one (cash, check, ACH, or the customer's own bank or credit-union loan). Custom-engineered designs, written proposals with the full price, no pressure.
+> HelloSun is a veteran-owned installer of premium solar and battery systems in Eastern Pennsylvania, based in Reading, PA. Free quotes for homes, farms, and businesses. Every system is owned by the customer from day one (cash, check, ACH, or the customer's own bank or credit-union loan). Custom-engineered designs, written proposals with the full price, no pressure.
 
 - Legal name: HelloSun, LLC
 - Based in: Reading, Berks County, Pennsylvania
-- Service area: Eastern Pennsylvania, including Berks, Lehigh, Northampton, Lancaster, Chester, and Lebanon counties. Not served: the City of Philadelphia and anywhere outside Pennsylvania.
+- Service area (full county list: https://www.hellosun.solar/service-area): Eastern Pennsylvania, including Berks, Lehigh, Northampton, Lancaster, Chester, and Lebanon counties. Not served: the City of Philadelphia and anywhere outside Pennsylvania.
 - Services: residential solar (rooftop and ground-mount), battery storage and whole-home backup, solar-ready roofing, commercial and agricultural solar, SREC setup help
 - Pennsylvania Home Improvement Contractor registration: PA227568
 - Phone: (484) 769-1333
