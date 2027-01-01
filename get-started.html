@@ -126,63 +126,23 @@ footer { padding: 48px 24px 24px; }
 <section class="legal-hero">
 <div class="eyebrow">Get Started</div>
 <h1>Start your solar proposal</h1>
-<p>Share a few details and we'll build a real proposal from your actual usage. No sales call, no pressure.</p>
+<p>Create your free HelloStation account, then choose how you'd like to start. No cost, no obligation.</p>
 </section>
 
 <!-- FORM -->
 <main class="form-wrap">
-<form class="form-card" action="https://my.hellosun.solar/auth/register" method="post" id="getStartedForm">
-<div class="row2">
-<div class="field">
-<label for="first">First name</label>
-<input type="text" id="first" name="first" autocomplete="given-name" required>
+<div class="form-card">
+<h2 style="font-size:1.25rem;color:#0D2B45;margin-bottom:6px;">Step 1: Create your account</h2>
+<p style="color:#3D4F5E;line-height:1.7;margin-bottom:18px;">Sign up with your email and mobile number. We'll text you a code to confirm your phone.</p>
+<h2 style="font-size:1.25rem;color:#0D2B45;margin-bottom:6px;">Step 2: Choose how to start</h2>
+<ul style="color:#3D4F5E;line-height:1.7;margin:0 0 22px 18px;">
+<li><strong>Build my quote online.</strong> Walk through your home, your electric usage, and your goals at your own pace. Our design team takes it from there.</li>
+<li><strong>Talk with us first.</strong> Tell us the best way to reach you, and we'll call, text, or email.</li>
+</ul>
+<a class="submit-btn" style="display:block;text-align:center;text-decoration:none;" href="https://my.hellosun.solar/auth/register">Create my free account</a>
+<p class="form-note">We never sell your information or send you spam. We only use it to contact you and build your proposal. <a href="/privacy">Privacy Policy</a></p>
+<p class="form-note">Prefer to just send a question? Use our <a href="/contact">Contact page</a>.</p>
 </div>
-<div class="field">
-<label for="last">Last name</label>
-<input type="text" id="last" name="last" autocomplete="family-name" required>
-</div>
-</div>
-<div class="field">
-<label for="email">Email</label>
-<input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required>
-</div>
-<div class="field">
-<label for="phone">Mobile phone</label>
-<input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="(484) 555-0100" required>
-</div>
-<div class="field">
-<label for="address">Service address</label>
-<input type="text" id="address" name="address" autocomplete="street-address" placeholder="Street, City, State, ZIP" required>
-</div>
-<div class="row2">
-<div class="field">
-<label for="utility">Electric utility <span class="opt">(optional)</span></label>
-<input type="text" id="utility" name="utility" placeholder="e.g. Met-Ed, PECO">
-</div>
-<div class="field">
-<label for="bill">Avg. monthly bill <span class="opt">(optional)</span></label>
-<input type="text" id="bill" name="bill" placeholder="$">
-</div>
-</div>
-
-<!-- SMS CONSENT (unchecked by default; not required to submit) -->
-<div class="consent">
-<div class="consent-top">
-<input type="checkbox" id="sms_consent" name="sms_consent" value="yes">
-<label for="sms_consent">Send me text message updates about my solar project, including appointment and install reminders and status updates. Msg and data rates may apply. Reply STOP to opt out anytime.</label>
-</div>
-<div class="consent-fine">
-Optional. SMS consent is <strong>not</strong> a condition of purchase and is unchecked by default.
-Message frequency is approximately 1&ndash;4 per month. Reply HELP for help, STOP to cancel.
-See our <a href="/sms-opt-in">SMS Terms</a> and <a href="/privacy">Privacy Policy</a>. Mobile opt-in
-data is never shared with third parties or affiliates for marketing.
-</div>
-</div>
-
-<button type="submit" class="submit-btn">Get my proposal started</button>
-<p class="form-note">By continuing you agree to our <a href="/terms">Terms of Service</a> and
-<a href="/privacy">Privacy Policy</a>. We'll use your details to prepare your proposal.</p>
-</form>
 </main>
 
 <!-- FOOTER -->
@@ -218,19 +178,11 @@ data is never shared with third parties or affiliates for marketing.
 </div>
 </div>
 <div class="footer-bottom">
-<span>&copy; 2026 HelloSun LLC. All rights reserved.</span>
+<span>&copy; 2027 HelloSun LLC. All rights reserved.</span>
 <span><a href="/privacy">Privacy Policy</a> &middot; <a href="/terms">Terms of Service</a></span>
 </div>
 </footer>
 
 <script src="/mobile-nav.js"></script>
-<script>
-// Hand off to the HelloStation sign-up to complete the account and confirm SMS consent.
-// No personal data is placed in the URL.
-document.getElementById('getStartedForm').addEventListener('submit', function (e) {
-  e.preventDefault();
-  window.location.href = 'https://my.hellosun.solar/auth/register';
-});
-</script>
 </body>
 </html>
