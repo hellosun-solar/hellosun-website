@@ -155,6 +155,12 @@
       max-width: 520px;
       text-shadow: 0 1px 8px rgba(0,0,0,0.45);
     }
+    .hero-sub-mobile, .hero-br-mobile { display: none; }
+    @media (max-width: 768px) {
+      .hero-sub-desktop { display: none; }
+      .hero-sub-mobile { display: block; }
+      .hero-br-mobile { display: inline; }
+    }
     .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; }
     .btn-primary {
       background: #FD8B21;
@@ -812,13 +818,16 @@
   <section class="hero">
     <div class="hero-content">
       <div class="hero-eyebrow">Eastern Pennsylvania &middot; Veteran Owned</div>
-      <h1>Energy independence,<br><span>installed.</span></h1>
-      <p class="hero-sub">
-        For homeowners who want to own their power. Premium solar and battery systems that belong to you from day one, custom-engineered for your home, with a straight price from the first conversation.
+      <h1>Energy independence,<br><span>installed.</span> <br class="hero-br-mobile">Minus the shady deal.</h1>
+      <p class="hero-sub hero-sub-desktop">
+        Solar you own outright, engineered for your home and built to last by a veteran-owned Berks County company. Make your own power, keep every available state and federal incentive, and save for the long haul.
+      </p>
+      <p class="hero-sub hero-sub-mobile">
+        Your system. Your power. Your savings, year after year. Engineered and installed right by a veteran-owned Berks County company, and every available incentive stays with you.
       </p>
       <div class="hero-actions">
-        <a href="/get-started" class="btn-primary">Get a Free Quote</a>
-        <a href="/portfolio" class="btn-ghost">See Our Work</a>
+        <a href="/get-started" class="btn-primary">Get a real proposal</a>
+        <a href="mailto:info@hellosun.solar?subject=My%20electric%20bill" class="btn-ghost">Send us your electric bill</a>
       </div>
     </div>
     <div class="hero-photo">
